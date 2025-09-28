@@ -10,4 +10,4 @@ A pangram is a phrase containing every letter of the English alphabet at least o
 
 
 # Execution
-The code is done using python 3.13.7. To execute, simply run ``main.py``. No need for exeternal librairies. 
+The code is done using Python 3.13.7. To execute, simply run ``main.py``. No need for exeternal librairies. 
